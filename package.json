@@ -1,0 +1,26 @@
+{
+  "name": "chomlong-dai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ចំណងដៃ — កម្មវិធីកត់ត្រា និងគ្រប់គ្រងចំណងដៃអាពាហ៍ពិពាហ៍ (React + Express + MongoDB)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "node --watch server/index.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed": "node server/seed.js",
+    "test": "node --test tests/",
+    "install:all": "npm install --no-bin-links && npm --prefix client install --no-bin-links"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
